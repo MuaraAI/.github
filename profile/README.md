@@ -18,8 +18,9 @@
   <a href="mailto:admin@muaraai.com"><img src="https://img.shields.io/badge/Email-admin@muaraai.com-0C3E5E?style=flat-square&labelColor=08182B" alt="Email admin@muaraai.com"></a>
 </p>
 
-MuaraAI is an independent team in Pontianak, Indonesia. We build software, local AI
-systems, and open research. Our code is open source, and we write up our research so
+MuaraAI is an open community in Pontianak, Indonesia, for people who want to learn,
+build projects, and contribute as builders, creatives, or security researchers. We build
+open-source software, local AI systems, and open research, and we write up our research so
 anyone can repeat it.
 
 Our most-starred project is [FluxCode](https://github.com/MuaraAI/FluxCode).
@@ -68,6 +69,24 @@ Our most-starred project is [FluxCode](https://github.com/MuaraAI/FluxCode).
   </tr>
 </table>
 
+## How the community works
+
+Members work in the open, on pull requests in this organization. Merged pull requests to
+our public repositories are counted automatically each month (Indonesia time, WIB).
+
+| Division | What you do | Monthly goal |
+| --- | --- | --- |
+| Builder | App, web, backend, automation, game, modding | 10 merged PRs, 50 commits inside them, 1 new repo |
+| Creative | Social media, image, video, copywriting, ideas | 2 new works (PRs labelled `karya-baru`) |
+| Cybersecurity | Find and fix security problems | 5 merged PRs and 1 accepted private report |
+
+You can pick one main division and an optional second one. Reaching the goal earns a
+recognition tier (Riak, Arus, Pasang, Samudra) shown in the member directory. Tiers are
+recognition only and carry no extra rights. There is also a weekly voice session on Discord.
+
+Read [CONTRIBUTING](https://github.com/MuaraAI/.github/blob/main/CONTRIBUTING.md) before your first pull request. Found a security
+problem? Please follow our [security policy](https://github.com/MuaraAI/.github/blob/main/SECURITY.md) and do not open a public issue.
+
 ## Based in Pontianak
 
 <p align="center">
@@ -76,7 +95,7 @@ Our most-starred project is [FluxCode](https://github.com/MuaraAI/FluxCode).
 
 We work out of Pontianak, West Kalimantan, a city that sits almost exactly on the equator.
 
-## Team
+## Founders
 
 <div align="center">
 <table align="center">
@@ -99,9 +118,10 @@ We work out of Pontianak, West Kalimantan, a city that sits almost exactly on th
 
 ## Join us
 
-We bring in new members based on what they have built. Send us a link to your work
-(Proof of Work) at [muaraai.com/onboarding](https://muaraai.com/onboarding), connect your
-GitHub account, and a maintainer will review it.
+Anyone can apply, whether you are a student, a learner, or a professional. Sign in with
+your GitHub account at [muaraai.com/onboarding](https://muaraai.com/onboarding), tell us
+why you want to join, and share a link to something you have built. A maintainer reviews
+each application, and approved members are invited to this organization.
 
 <p>
   <a href="https://muaraai.com/onboarding"><img src="https://img.shields.io/badge/Apply_at-muaraai.com%2Fonboarding-92EEFF?style=for-the-badge&labelColor=08182B" alt="Apply at muaraai.com/onboarding"></a>
