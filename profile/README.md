@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://discord.gg/hu9JtHHxw6"><img src="https://img.shields.io/badge/Discord-join-0C3E5E?style=flat-square&logo=discord&logoColor=92EEFF&labelColor=08182B" alt="Join our Discord"></a>
   <a href="https://x.com/MuaraAI"><img src="https://img.shields.io/badge/X-@MuaraAI-0C3E5E?style=flat-square&logo=x&logoColor=92EEFF&labelColor=08182B" alt="X @MuaraAI"></a>
   <a href="https://www.instagram.com/muara.ai/"><img src="https://img.shields.io/badge/Instagram-muara.ai-0C3E5E?style=flat-square&logo=instagram&logoColor=92EEFF&labelColor=08182B" alt="Instagram muara.ai"></a>
   <a href="https://www.threads.com/@muara.ai"><img src="https://img.shields.io/badge/Threads-@muara.ai-0C3E5E?style=flat-square&logo=threads&logoColor=92EEFF&labelColor=08182B" alt="Threads @muara.ai"></a>
@@ -82,7 +83,7 @@ our public repositories are counted automatically each month (Indonesia time, WI
 
 You can pick one main division and an optional second one. Reaching the goal earns a
 recognition tier (Riak, Arus, Pasang, Samudra) shown in the member directory. Tiers are
-recognition only and carry no extra rights. There is also a weekly voice session on Discord.
+recognition only and carry no extra rights. There is also a weekly voice session on [our Discord](https://discord.gg/hu9JtHHxw6).
 
 Read [CONTRIBUTING](https://github.com/MuaraAI/.github/blob/main/CONTRIBUTING.md) before your first pull request. Found a security
 problem? Please follow our [security policy](https://github.com/MuaraAI/.github/blob/main/SECURITY.md) and do not open a public issue.
@@ -122,6 +123,8 @@ Anyone can apply, whether you are a student, a learner, or a professional. Sign 
 your GitHub account at [muaraai.com/onboarding](https://muaraai.com/onboarding), tell us
 why you want to join, and share a link to something you have built. A maintainer reviews
 each application, and approved members are invited to this organization.
+
+Come say hi on [Discord](https://discord.gg/hu9JtHHxw6), where we chat, share news, and hold weekly sessions.
 
 <p>
   <a href="https://muaraai.com/onboarding"><img src="https://img.shields.io/badge/Apply_at-muaraai.com%2Fonboarding-92EEFF?style=for-the-badge&labelColor=08182B" alt="Apply at muaraai.com/onboarding"></a>
